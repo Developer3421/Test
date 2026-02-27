@@ -1,6 +1,8 @@
-﻿namespace NewProject2;
+namespace NewProject2;
 
 public class Class1
 {
 
 }
+
+
